@@ -1,6 +1,6 @@
 # aws-labs
 
-## AWS S3 Static Website Hosting
+## Lab 1 - AWS S3 Static Website Hosting
 
 ## Project Overview
 Deployed a static page using S3, first through the AWS Console and then using CLI.
@@ -56,3 +56,51 @@ aws s3api get-bucket-website \
 - IAM permissions.
 - AWS CLI authentication and profiles.
 - Uploading files with AWS CLI.
+
+
+## Lab 2 - AWS EC2 Linux Web Server
+
+## Project Overview
+Deployed a Linux web server on Amazon EC2 using AWS CLI and automated Apache installation through EC2 User Data.
+
+## AWS Services
+- Amazon EC2
+- Amazon VPC
+- Security Groups
+- IAM
+
+## Technologies
+- Amazon Linux 2023
+- Apache HTTP Server
+- AWS CLI
+- Bash
+
+## Implementation
+1. Discovered the default VPC and subnet.
+2. Created an EC2 Security Group.
+3. Configured HTTP and restricted SSH access.
+4. Created an EC2 key pair.
+5. Created an Amazon Linux 2023 instance.
+6. Used EC2 User Data to install Apache.
+7. Deployed a custom HTML webpage.
+8. Verified the deployment using curl.
+
+## Verification
+- EC2 instance successfully launched.
+- Apache HTTP Server running.
+- HTTP response: 200 OK.
+- Custom HTML page successfully served.
+
+## Security
+- SSH restricted to my public IP.
+- HTTP publicly accessible.
+- Private SSH key excluded from GitHub.
+- IAM permissions managed through dedicated policies.
+
+## What I Learned
+- EC2 instance provisioning.
+- Linux server administration.
+- Security Group configuration.
+- IAM permissions.
+- SSH key management.
+- Automated deployments using User Data.
